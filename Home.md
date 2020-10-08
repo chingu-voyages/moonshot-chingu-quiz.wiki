@@ -2,13 +2,15 @@
 
 This is the humble beginnings of what will hopefully become a very helpful place to find more information about how the app is constructed in order to allow contributions to be made in line with the style and philosophy set in place by the core team.
 
-### General conventions and principles:
+#### -- Looking to work on the Back-End / API / DataBase? Start with our [[DataBase Setup Guide | local database setup]]
+
+### Front-End conventions:
 
 **1. React Hooks** <br />
-We are choosing to use (React Hooks)[https://reactjs.org/docs/hooks-reference.html] in place of traditional Class-based React. Hooks provide great functionality and the option to mainly use functional components. Please feel free to reach out if you're not familiar with this approach and we will be happy to help!
+We are choosing to use [React Hooks](https://reactjs.org/docs/hooks-reference.html) in place of traditional Class-based React. Hooks provide great functionality and the option to mainly use functional components. Please feel free to reach out if you're not familiar with this approach and we will be happy to help!
 
 **2. Styles:** <br />
-We are using (Styled Components)[https://styled-components.com/] for most of our styling. There are some basic styles in place for font-family and normalization across browsers.
+We are using [Styled Components](https://styled-components.com/) for most of our styling. There are some basic styles in place for font-family and normalization across browsers.
 
 Base styles <br />
 `root > client > components > shared > styles.js` <br />
